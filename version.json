@@ -1,13 +1,12 @@
 {
-  "code": 6,
-  "name": "4.2",
+  "code": 7,
+  "name": "4.3",
   "apk": "https://raw.githubusercontent.com/huulich-art/thuthanhbapno/main/ThuThanhBapNo.apk",
-  "sha256": "b9e259ff5499a09a0e93749c48bb152eb649c4b775953a3dd9c363c1c0ea856c",
+  "sha256": "477c4f1a02c92f48790259098f0f7d00c3d65be2171dd8e11bfecd94bf17edd4",
   "notes": [
-    "Bản đồ mới: đường vòng cách xa nhau, thành luôn ở phía xa cửa ra quái",
-    "Quái bay lượn vòng, không lao thẳng vào thành",
-    "Ô đang chọn sáng lên và tỏa cột sáng",
-    "Thưởng bắp tăng 20%"
+    "Quái đông hơn gần 70% ở mọi màn, ra dồn dập hơn",
+    "Sửa lỗi Vô tận: ba đợt đầu không có quái",
+    "Thưởng bắp khi thắng tăng thêm"
   ],
   "sync": "https://script.google.com/macros/s/AKfycbwmwfC6lfXFjBtmPZJ594CZKLkAHFyS_HjdiNWV51dzOtyU9AC01qcAk5zMEW_MEIWZ/exec"
 }
