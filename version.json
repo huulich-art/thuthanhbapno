@@ -1,12 +1,15 @@
 {
-  "code": 10,
-  "name": "1.1",
+  "code": 11,
+  "name": "1.2",
   "apk": "https://raw.githubusercontent.com/huulich-art/thuthanhbapno/main/ThuThanhBapNo.apk",
-  "sha256": "d77ff79b02cad2bc5f5bb6c0802b6e1175505367d118cc2fa7edc10da64dcdbe",
+  "sha256": "5ba8889fde35c52668aa126712e9d6747f9d33f76915e723ee7dc09be0ef86cc",
   "notes": [
-    "Mỗi loại vũ khí mua được 2 cái cho hai anh hùng",
-    "Nút skill nhỏ lại, xếp vòng cung quanh ảnh tướng",
-    "Chạm liền hai skill thì tung nối tiếp nhau"
+    "Sự kiện mới: sự kiện ngày, thử thách ngày, sự kiện tuần, trùm thế giới",
+    "Mỗi ngày 10 nhiệm vụ, có rương thưởng; thêm nhiệm vụ tuần",
+    "Thành tựu chia thành 133 bậc",
+    "Sổ tay quái chỉ rõ nên dùng súng nào",
+    "Màn thường khó hơn, súng quan trọng hơn",
+    "Tự thông báo khi có bản mới"
   ],
   "sync": "https://script.google.com/macros/s/AKfycbwmwfC6lfXFjBtmPZJ594CZKLkAHFyS_HjdiNWV51dzOtyU9AC01qcAk5zMEW_MEIWZ/exec"
 }
