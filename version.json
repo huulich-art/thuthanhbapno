@@ -1,14 +1,12 @@
 {
-  "code": 9,
-  "name": "1.0",
+  "code": 10,
+  "name": "1.1",
   "apk": "https://raw.githubusercontent.com/huulich-art/thuthanhbapno/main/ThuThanhBapNo.apk",
-  "sha256": "2c2d665d07fd554c6940a13481f302862ec7a8e8268650e746e140d6fe3082a4",
+  "sha256": "d77ff79b02cad2bc5f5bb6c0802b6e1175505367d118cc2fa7edc10da64dcdbe",
   "notes": [
-    "Mỗi anh hùng có 3 skill, mở ở cấp 5, 15 và 30",
-    "Vòng kinh nghiệm quanh ảnh tướng trong trận",
-    "Màn hình anh hùng gọn lại, mỗi thông tin một dòng",
-    "Trùm trâu hơn để cân với skill",
-    "Đặt lại tên phiên bản thành 1.0"
+    "Mỗi loại vũ khí mua được 2 cái cho hai anh hùng",
+    "Nút skill nhỏ lại, xếp vòng cung quanh ảnh tướng",
+    "Chạm liền hai skill thì tung nối tiếp nhau"
   ],
   "sync": "https://script.google.com/macros/s/AKfycbwmwfC6lfXFjBtmPZJ594CZKLkAHFyS_HjdiNWV51dzOtyU9AC01qcAk5zMEW_MEIWZ/exec"
 }
