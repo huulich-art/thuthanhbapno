@@ -1,12 +1,13 @@
 {
-  "code": 5,
-  "name": "4.1",
+  "code": 6,
+  "name": "4.2",
   "apk": "https://raw.githubusercontent.com/huulich-art/thuthanhbapno/main/ThuThanhBapNo.apk",
-  "sha256": "94846b939970820cca742eb3e892dc384a7fd794ba5c700163696350cfe0aead",
+  "sha256": "b9e259ff5499a09a0e93749c48bb152eb649c4b775953a3dd9c363c1c0ea856c",
   "notes": [
-    "Mỗi màn từ 10 đợt trở lên, quái đông hơn, mỗi đợt máu thêm 10%",
-    "Trùm ở màn 5, 10, 15, 20 của mỗi vùng",
-    "Hai trùm mới: Tinh Anh và Vàng"
+    "Bản đồ mới: đường vòng cách xa nhau, thành luôn ở phía xa cửa ra quái",
+    "Quái bay lượn vòng, không lao thẳng vào thành",
+    "Ô đang chọn sáng lên và tỏa cột sáng",
+    "Thưởng bắp tăng 20%"
   ],
   "sync": "https://script.google.com/macros/s/AKfycbwmwfC6lfXFjBtmPZJ594CZKLkAHFyS_HjdiNWV51dzOtyU9AC01qcAk5zMEW_MEIWZ/exec"
 }
