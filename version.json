@@ -1,0 +1,12 @@
+{
+  "code": 4,
+  "name": "4.0",
+  "apk": "https://raw.githubusercontent.com/huulich-art/thuthanhbapno/main/ThuThanhBapNo.apk",
+  "sha256": "8e77e395e344fa35799bb3cf9c86d6d59fcc50d2d01c19dbcc976485f6eaf0e1",
+  "notes": [
+    "160 màn, mỗi vùng đất 20 màn",
+    "Tài khoản chơi trên nhiều máy, tự đồng bộ khi có mạng",
+    "Cập nhật ngay trong game"
+  ],
+  "sync": "https://script.google.com/macros/s/AKfycbwmwfC6lfXFjBtmPZJ594CZKLkAHFyS_HjdiNWV51dzOtyU9AC01qcAk5zMEW_MEIWZ/exec"
+}
