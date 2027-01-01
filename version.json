@@ -1,15 +1,14 @@
 {
-  "code": 8,
-  "name": "5.0",
+  "code": 9,
+  "name": "1.0",
   "apk": "https://raw.githubusercontent.com/huulich-art/thuthanhbapno/main/ThuThanhBapNo.apk",
-  "sha256": "cc9c1445ef1ced943b714ce48a1d30165dde31cf8ae2977c9f7caa1d73db5272",
+  "sha256": "2c2d665d07fd554c6940a13481f302862ec7a8e8268650e746e140d6fe3082a4",
   "notes": [
-    "Anh hùng lên cấp bằng kinh nghiệm khi ra trận, hoặc luyện bằng bắp, tối đa cấp 80",
-    "Súng trong xưởng và vũ khí anh hùng nâng được tới cấp 30",
-    "Khảm ngọc: mỗi món tối đa 3 viên khác loại, 10 loại ngọc",
-    "Thêm áo, quần, mũ cổ trang",
-    "Mỗi tài khoản chỉ chơi trên một máy cùng lúc",
-    "Lưu tiến trình hai lớp, khó mất hơn"
+    "Mỗi anh hùng có 3 skill, mở ở cấp 5, 15 và 30",
+    "Vòng kinh nghiệm quanh ảnh tướng trong trận",
+    "Màn hình anh hùng gọn lại, mỗi thông tin một dòng",
+    "Trùm trâu hơn để cân với skill",
+    "Đặt lại tên phiên bản thành 1.0"
   ],
   "sync": "https://script.google.com/macros/s/AKfycbwmwfC6lfXFjBtmPZJ594CZKLkAHFyS_HjdiNWV51dzOtyU9AC01qcAk5zMEW_MEIWZ/exec"
 }
