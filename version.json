@@ -1,15 +1,14 @@
 {
-  "code": 11,
-  "name": "1.2",
+  "code": 12,
+  "name": "1.3",
   "apk": "https://raw.githubusercontent.com/huulich-art/thuthanhbapno/main/ThuThanhBapNo.apk",
-  "sha256": "5ba8889fde35c52668aa126712e9d6747f9d33f76915e723ee7dc09be0ef86cc",
+  "sha256": "f76b8d2507c0159b886cdac64881fc937703ae723b1e4edf583e7e550d11e1e0",
   "notes": [
-    "Sự kiện mới: sự kiện ngày, thử thách ngày, sự kiện tuần, trùm thế giới",
-    "Mỗi ngày 10 nhiệm vụ, có rương thưởng; thêm nhiệm vụ tuần",
-    "Thành tựu chia thành 133 bậc",
-    "Sổ tay quái chỉ rõ nên dùng súng nào",
-    "Màn thường khó hơn, súng quan trọng hơn",
-    "Tự thông báo khi có bản mới"
+    "Năm bộ đồ có sức mạnh riêng và hiệu ứng quanh người",
+    "Cường hóa vũ khí, mũ, áo, quần, ủng tới +10 bằng ngọc nâng cấp",
+    "Ngọc nâng cấp mua được hoặc rơi từ trùm",
+    "Mỗi món trang bị mua được 2 cái, thêm Hài Gấm",
+    "Quái thường đông thêm 30%"
   ],
   "sync": "https://script.google.com/macros/s/AKfycbwmwfC6lfXFjBtmPZJ594CZKLkAHFyS_HjdiNWV51dzOtyU9AC01qcAk5zMEW_MEIWZ/exec"
 }
