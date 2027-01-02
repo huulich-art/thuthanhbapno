@@ -1,14 +1,11 @@
 {
-  "code": 12,
-  "name": "1.3",
+  "code": 13,
+  "name": "1.4",
   "apk": "https://raw.githubusercontent.com/huulich-art/thuthanhbapno/main/ThuThanhBapNo.apk",
-  "sha256": "f76b8d2507c0159b886cdac64881fc937703ae723b1e4edf583e7e550d11e1e0",
+  "sha256": "325ac6048a323b889c57e441774b500f429c8c88df6a1d71fec1776d9a84a0ec",
   "notes": [
-    "Năm bộ đồ có sức mạnh riêng và hiệu ứng quanh người",
-    "Cường hóa vũ khí, mũ, áo, quần, ủng tới +10 bằng ngọc nâng cấp",
-    "Ngọc nâng cấp mua được hoặc rơi từ trùm",
-    "Mỗi món trang bị mua được 2 cái, thêm Hài Gấm",
-    "Quái thường đông thêm 30%"
+    "Trùm thế giới đổi thành đấu trường: điều khiển tướng né đòn, tung skill, đánh tay đôi",
+    "Mũi tên hai bên để đổi anh hùng ở mọi mục"
   ],
   "sync": "https://script.google.com/macros/s/AKfycbwmwfC6lfXFjBtmPZJ594CZKLkAHFyS_HjdiNWV51dzOtyU9AC01qcAk5zMEW_MEIWZ/exec"
 }
